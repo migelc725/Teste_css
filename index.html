@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RedLine</title>
+  <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="bootstrap/bootstrap.bundle.min.js" defer></script>
+</head>
+
+<body>
+
+  <header id="inicio" class="cabecalho">
+    <nav class="navbar navbar-expand-lg" aria-label="Navegação principal">
+      <div class="container-fluid">
+
+        <a class="navbar-brand" href="#inicio">RedLine</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#menu" aria-controls="menu" aria-expanded="false"
+                aria-label="Abrir ou fechar menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div id="menu" class="collapse navbar-collapse">
+          <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link" href="#destaques">Destaques</a></li>
+            <li class="nav-item"><a class="nav-link" href="#galeria">Galeria</a></li>
+            <li class="nav-item"><a class="nav-link" href="#duvidas">Perguntas</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </nav>
+  </header>
+
+  <main class="pagina">
+
+    <!-- Apresentação -->
+    <section class="apresentacao" aria-labelledby="titulo">
+
+      <div class="texto-abertura">
+        <h1 id="titulo">O mundo das motas</h1>
+
+        <p>
+          Bem-vindo ao RedLine! Descobre o fascinante mundo das motas,
+          desde modelos desportivos e potentes até motas ideais para viagens.
+          Explora diferentes estilos e conhece a paixão pelas duas rodas.
+        </p>
+
+        <a class="acao" href="tipos.de.motas/index.html">Explore diversos modelos de motas</a>
+      </div>
+
+      <img class="foto-capa" src="img/capa.png"
+           alt="Mota numa estrada de montanha">
+
+    </section>
+
+    <!-- Destaques -->
+    <section id="destaques" aria-labelledby="titulo-destaques">
+
+      <h2 id="titulo-destaques">Principais modelos de motas</h2>
+
+      <div class="row g-4 grelha-destaques">
+
+        <div class="col-12 col-md-6 col-xl-4 coluna-destaque">
+          <article class="destaque">
+
+            <img class="foto-cartao" src="img/destaque-1.png"
+                 alt="Mota desportiva">
+
+            <div class="conteudo-cartao">
+              <h3>Motas desportivas</h3>
+
+              <p>
+                Criadas para oferecer velocidade, desempenho e agilidade.
+                Apresentam um design aerodinâmico e desportivo.
+              </p>
+
+              <a class="ligacao-cartao" href="#galeria">Explorar a galeria</a>
+            </div>
+
+          </article>
+        </div>
+
+        <div class="col-12 col-md-6 col-xl-4 coluna-destaque">
+          <article class="destaque">
+
+            <img class="foto-cartao" src="img/destaque-2.png"
+                 alt="Mota naked">
+
+            <div class="conteudo-cartao">
+              <h3>Motas Naked</h3>
+
+              <p>
+                Destacam-se pelo estilo moderno, simplicidade e versatilidade.
+                São bastante utilizadas no dia a dia.
+              </p>
+
+              <a class="ligacao-cartao" href="#galeria">Explorar a galeria</a>
+            </div>
+
+          </article>
+        </div>
+
+        <div class="col-12 col-md-6 col-xl-4 coluna-destaque">
+          <article class="destaque">
+
+            <img class="foto-cartao" src="img/destaque-3.png"
+                 alt="Mota touring">
+
+            <div class="conteudo-cartao">
+              <h3>Motas Touring</h3>
+
+              <p>
+                Desenvolvidas para viagens longas, oferecem conforto,
+                estabilidade e espaço para bagagem.
+              </p>
+
+              <a class="ligacao-cartao" href="#galeria">Explorar a galeria</a>
+            </div>
+
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Galeria -->
+    <section id="galeria" aria-labelledby="titulo-galeria">
+
+      <h2 id="titulo-galeria">Galeria de motas</h2>
+
+      <div id="galeria-tema" class="carousel slide" aria-label="Galeria do tema">
+
+        <div class="carousel-inner">
+
+          <div class="carousel-item active">
+            <figure class="diapositivo">
+              <img class="foto-galeria" src="img/desportivas.jpg"
+                   alt="Mota desportiva">
+              <figcaption>Motas desportivas: velocidade e desempenho.</figcaption>
+            </figure>
+          </div>
+
+          <div class="carousel-item">
+            <figure class="diapositivo">
+              <img class="foto-galeria" src="img/naked.png"
+                   alt="Mota naked">
+              <figcaption>Motas Naked: estilo e versatilidade.</figcaption>
+            </figure>
+          </div>
+
+          <div class="carousel-item">
+            <figure class="diapositivo">
+              <img class="foto-galeria" src="img/touring.jpg"
+                   alt="Mota touring">
+              <figcaption>Motas Touring: conforto para grandes viagens.</figcaption>
+            </figure>
+          </div>
+
+        </div>
+
+        <div class="controlos-galeria">
+          <button type="button" data-bs-target="#galeria-tema"
+                  data-bs-slide="prev">Anterior</button>
+
+          <button type="button" data-bs-target="#galeria-tema"
+                  data-bs-slide="next">Seguinte</button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Perguntas frequentes -->
+    <section id="duvidas" aria-labelledby="titulo-duvidas">
+
+      <h2 id="titulo-duvidas">Perguntas frequentes</h2>
+
+      <div class="accordion" id="perguntas">
+
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button type="button" class="accordion-button collapsed"
+                    data-bs-toggle="collapse" data-bs-target="#resposta-1"
+                    aria-expanded="false" aria-controls="resposta-1">
+              Qual foi a primeira mota?
+            </button>
+          </h3>
+
+          <div id="resposta-1" class="accordion-collapse collapse"
+               data-bs-parent="#perguntas">
+            <div class="accordion-body">
+              A primeira motocicleta a petróleo foi criada por Gottlieb Daimler
+              e Wilhelm Maybach, em 1885.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button type="button" class="accordion-button collapsed"
+                    data-bs-toggle="collapse" data-bs-target="#resposta-2"
+                    aria-expanded="false" aria-controls="resposta-2">
+              Quais são os principais modelos de motas?
+            </button>
+          </h3>
+
+          <div id="resposta-2" class="accordion-collapse collapse"
+               data-bs-parent="#perguntas">
+            <div class="accordion-body">
+              Existem vários modelos, como a Honda CBR, Yamaha R1, Suzuki Hayabusa,
+              BMW S1000RR e Ducati Panigale.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button type="button" class="accordion-button collapsed"
+                    data-bs-toggle="collapse" data-bs-target="#resposta-3"
+                    aria-expanded="false" aria-controls="resposta-3">
+              Que equipamento é importante utilizar?
+            </button>
+          </h3>
+
+          <div id="resposta-3" class="accordion-collapse collapse"
+               data-bs-parent="#perguntas">
+            <div class="accordion-body">
+              O capacete homologado é obrigatório. Também é importante
+              utilizar luvas, casaco, calças e botas adequadas.
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="rodape">
+    <p>RedLine · Criado por [O teu nome]</p>
+    <p>Créditos das imagens: identificar as fontes das fotografias utilizadas.</p>
+    <a href="#inicio">Voltar ao início</a>
+  </footer>
+
+</body>
+</html>

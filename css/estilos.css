@@ -1,0 +1,182 @@
+
+/* Estilo geral */
+body {
+    background-color: #171719;
+    color: #eeeeee;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* Navegação */
+.cabecalho {
+    background-color: #101012;
+    border-bottom: 2px solid #d92332;
+}
+
+.navbar {
+    padding: 18px 30px;
+}
+
+.navbar-brand {
+    color: #e63946;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: white;
+    margin-left: 15px;
+}
+
+.nav-link:hover {
+    color: #e63946;
+}
+
+/* Conteúdo */
+.pagina {
+    max-width: 1150px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+h1 {
+    color: white;
+    font-size: 42px;
+    font-weight: bold;
+}
+
+h2 {
+    color: #e63946;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+h3 {
+    color: white;
+}
+
+/* Apresentação */
+.apresentacao {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    margin-bottom: 65px;
+}
+
+.texto-abertura {
+    flex: 1;
+}
+
+.foto-capa {
+    width: 50%;
+    border-radius: 12px;
+}
+
+/* Botões */
+.acao {
+    display: inline-block;
+    background-color: #d92332;
+    color: white;
+    padding: 13px 22px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.acao:hover {
+    background-color: #a81725;
+}
+
+/* Cartões */
+.destaque {
+    background-color: #242427;
+    border: 1px solid #38383d;
+    border-radius: 10px;
+    overflow: hidden;
+    height: 100%;
+    transition: transform 0.3s;
+}
+
+.destaque:hover {
+    transform: translateY(-5px);
+}
+
+.foto-cartao {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.conteudo-cartao {
+    padding: 20px;
+}
+
+.ligacao-cartao {
+    color: #e63946;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Galeria */
+.diapositivo {
+    background-color: #242427;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.foto-galeria {
+    width: 100%;
+    max-height: 450px;
+    object-fit: contain;
+}
+
+.diapositivo figcaption {
+    padding: 15px;
+    color: white;
+}
+
+/* Perguntas */
+.accordion-item {
+    background-color: #242427;
+    color: white;
+    border: 1px solid #38383d;
+}
+
+.accordion-button {
+    background-color: #242427;
+    color: white;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: #d92332;
+    color: white;
+}
+
+/* Rodapé */
+.rodape {
+    background-color: #101012;
+    color: #cccccc;
+    text-align: center;
+    padding: 30px;
+    border-top: 2px solid #d92332;
+}
+
+.rodape a {
+    color: #e63946;
+}
+
+/* Telemóveis */
+@media (max-width: 767px) {
+    .apresentacao {
+        flex-direction: column;
+    }
+
+    .foto-capa {
+        width: 100%;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+}
