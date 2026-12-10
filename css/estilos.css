@@ -97,10 +97,6 @@ h3 {
     transition: transform 0.3s;
 }
 
-.destaque:hover {
-    transform: translateY(-5px);
-}
-
 .foto-cartao {
     width: 100%;
     height: 210px;
