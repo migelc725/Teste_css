@@ -1,178 +1,245 @@
-
-/* Estilo geral */
+/* Estilo geral da página */
 body {
-    background-color: #171719;
-    color: #eeeeee;
-    font-family: Arial, sans-serif;
-    margin: 0;
+    background-color: #171719; /* Define o fundo escuro da página */
+    color: #eeeeee; /* Define a cor padrão do texto */
+    font-family: Arial, sans-serif; /* Escolhe o tipo de letra */
+    margin: 0; /* Remove a margem padrão do navegador */
 }
 
-/* Navegação */
+/* Cabeçalho e navegação */
 .cabecalho {
-    background-color: #101012;
-    border-bottom: 2px solid #d92332;
+    background-color: #101012; /* Define o fundo do cabeçalho */
+    border-bottom: 2px solid #d92332; /* Acrescenta uma linha vermelha por baixo */
 }
 
 .navbar {
-    padding: 18px 30px;
+    padding: 18px 30px; /* Cria espaço interior na barra de navegação */
 }
 
 .navbar-brand {
-    color: #e63946;
-    font-size: 26px;
-    font-weight: bold;
+    color: #e63946; /* Pinta o nome da marca de vermelho */
+    font-size: 26px; /* Define o tamanho do nome da marca */
+    font-weight: bold; /* Coloca o nome da marca a negrito */
 }
 
 .nav-link {
-    color: white;
-    margin-left: 15px;
+    color: white; /* Define a cor dos links do menu */
+    margin-left: 15px; /* Afasta cada link do elemento anterior */
 }
 
 .nav-link:hover {
-    color: #e63946;
+    color: #e63946; /* Muda o link para vermelho quando o rato passa por cima */
 }
 
-/* Conteúdo */
+/* Área principal e títulos */
 .pagina {
-    max-width: 1150px;
-    margin: 40px auto;
-    padding: 20px;
+    max-width: 1150px; /* Limita a largura máxima do conteúdo */
+    margin: 40px auto; /* Cria espaço acima e abaixo e centra o conteúdo */
+    padding: 20px; /* Cria espaço entre o conteúdo e os limites da área */
 }
 
 h1 {
-    color: white;
-    font-size: 42px;
-    font-weight: bold;
+    color: white; /* Define a cor do título principal */
+    font-size: 42px; /* Define o tamanho do título principal */
+    font-weight: bold; /* Coloca o título principal a negrito */
 }
 
 h2 {
-    color: #e63946;
-    margin-bottom: 25px;
-    font-weight: bold;
+    color: #e63946; /* Define os títulos secundários a vermelho */
+    margin-bottom: 25px; /* Cria espaço abaixo do título */
+    font-weight: bold; /* Coloca o título a negrito */
 }
 
 h3 {
-    color: white;
+    color: white; /* Define a cor dos títulos mais pequenos */
 }
 
-/* Apresentação */
+/* Secção de apresentação */
 .apresentacao {
-    display: flex;
-    align-items: center;
-    gap: 35px;
-    margin-bottom: 65px;
+    display: flex; /* Coloca o texto e a imagem lado a lado */
+    align-items: center; /* Alinha verticalmente o texto e a imagem */
+    gap: 35px; /* Define o espaço entre o texto e a imagem */
+    margin-bottom: 65px; /* Cria espaço abaixo da apresentação */
 }
 
 .texto-abertura {
-    flex: 1;
+    flex: 1; /* Permite ao texto ocupar o espaço disponível */
 }
 
 .foto-capa {
-    width: 50%;
-    border-radius: 12px;
+    width: 50%; /* Define a imagem com metade da largura da secção */
+    border-radius: 12px; /* Arredonda os cantos da imagem */
 }
 
-/* Botões */
+/* Botão de ação */
 .acao {
-    display: inline-block;
-    background-color: #d92332;
-    color: white;
-    padding: 13px 22px;
-    border-radius: 5px;
-    text-decoration: none;
-    font-weight: bold;
+    display: inline-block; /* Permite aplicar tamanho e espaçamento ao link */
+    background-color: #d92332; /* Define o fundo vermelho do botão */
+    color: white; /* Define a cor do texto do botão */
+    padding: 13px 22px; /* Cria espaço interior no botão */
+    border-radius: 5px; /* Arredonda os cantos do botão */
+    text-decoration: none; /* Remove o sublinhado do link */
+    font-weight: bold; /* Coloca o texto do botão a negrito */
 }
 
 .acao:hover {
-    background-color: #a81725;
+    background-color: #a81725; /* Escurece o botão quando o rato passa por cima */
 }
 
-/* Cartões */
+/* Cartões de conteúdo */
 .destaque {
-    background-color: #242427;
-    border: 1px solid #38383d;
-    border-radius: 10px;
-    overflow: hidden;
-    height: 100%;
-    transition: transform 0.3s;
+    background-color: #242427; /* Define o fundo dos cartões */
+    border: 1px solid #38383d; /* Desenha um contorno à volta dos cartões */
+    border-radius: 10px; /* Arredonda os cantos dos cartões */
+    overflow: hidden; /* Esconde o conteúdo que ultrapassa os cantos */
+    height: 100%; /* Faz o cartão ocupar toda a altura disponível */
+    transition: transform 0.3s; /* Suaviza a animação de transformação */
 }
 
 .foto-cartao {
-    width: 100%;
-    height: 210px;
-    object-fit: cover;
+    width: 100%; /* Faz a imagem ocupar toda a largura do cartão */
+    height: 210px; /* Define a altura da imagem */
+    object-fit: cover; /* Preenche a área sem deformar a imagem */
 }
 
 .conteudo-cartao {
-    padding: 20px;
+    padding: 20px; /* Cria espaço interior à volta do texto do cartão */
 }
 
 .ligacao-cartao {
-    color: #e63946;
-    text-decoration: none;
-    font-weight: bold;
+    color: #e63946; /* Define a cor do link no cartão */
+    text-decoration: none; /* Remove o sublinhado do link */
+    font-weight: bold; /* Coloca o link a negrito */
 }
 
-/* Galeria */
-.diapositivo {
-    background-color: #242427;
-    padding: 15px;
-    border-radius: 10px;
-    text-align: center;
+/* Galeria de imagens */
+.introducao-galeria {
+    margin: -10px 0 30px; /* Ajusta o espaço à volta do texto introdutório */
+    color: #cccccc; /* Define a cor do texto introdutório */
+    font-size: 1.05rem; /* Define ligeiramente maior o tamanho da letra */
+}
+
+.grelha-galeria {
+    display: grid; /* Organiza os elementos numa grelha */
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); /* Ajusta automaticamente o número e a largura das colunas */
+    gap: 36px 28px; /* Define o espaço entre linhas e colunas */
+}
+
+.item-galeria {
+    margin: 0; /* Remove as margens padrão do elemento */
+    text-align: center; /* Centra o texto do elemento */
 }
 
 .foto-galeria {
-    width: 100%;
-    max-height: 450px;
-    object-fit: contain;
+    display: block; /* Apresenta a imagem como bloco */
+    width: 100%; /* Faz a imagem ocupar toda a largura disponível */
+    height: 260px; /* Define a altura da imagem */
+    object-fit: contain; /* Mostra a imagem inteira sem a cortar */
+    border-radius: 12px; /* Arredonda os cantos da imagem */
 }
 
-.diapositivo figcaption {
-    padding: 15px;
-    color: white;
+.item-galeria figcaption {
+    padding-top: 14px; /* Cria espaço acima da legenda */
 }
 
-/* Perguntas */
+.item-galeria h2 {
+    margin-bottom: 6px; /* Define o espaço abaixo do título da legenda */
+    font-size: 1.3rem; /* Define o tamanho do título da legenda */
+}
+
+.item-galeria p {
+    margin: 0; /* Remove as margens do parágrafo */
+    color: #cccccc; /* Define a cor do texto da legenda */
+}
+
+/* Espaço entre os modelos em destaque e as perguntas frequentes */
+#duvidas {
+    margin-top: 70px; /* Afasta as perguntas frequentes dos modelos */
+}
+
+/* Perguntas frequentes */
 .accordion-item {
-    background-color: #242427;
-    color: white;
-    border: 1px solid #38383d;
+    background-color: #242427; /* Define o fundo de cada pergunta */
+    color: white; /* Define a cor do texto das perguntas */
+    border: 1px solid #38383d; /* Desenha o contorno de cada pergunta */
 }
 
 .accordion-button {
-    background-color: #242427;
-    color: white;
+    background-color: #242427; /* Define o fundo do botão da pergunta */
+    color: white; /* Define a cor do texto do botão */
 }
 
 .accordion-button:not(.collapsed) {
-    background-color: #d92332;
-    color: white;
+    background-color: #d92332; /* Muda o fundo quando a pergunta está aberta */
+    color: white; /* Mantém o texto branco quando a pergunta está aberta */
 }
 
 /* Rodapé */
 .rodape {
-    background-color: #101012;
-    color: #cccccc;
-    text-align: center;
-    padding: 30px;
-    border-top: 2px solid #d92332;
+    background-color: #101012; /* Define o fundo do rodapé */
+    color: #cccccc; /* Define a cor do texto do rodapé */
+    text-align: center; /* Centra o conteúdo do rodapé */
+    padding: 30px; /* Cria espaço interior no rodapé */
+    border-top: 2px solid #d92332; /* Acrescenta uma linha vermelha por cima */
 }
 
 .rodape a {
-    color: #e63946;
+    color: #e63946; /* Define a cor dos links do rodapé */
 }
 
-/* Telemóveis */
-@media (max-width: 767px) {
+/* Ajustes para telemóveis */
+@media (max-width: 767px) { /* Aplica estas regras em ecrãs com até 767 píxeis */
     .apresentacao {
-        flex-direction: column;
+        flex-direction: column; /* Coloca o texto e a imagem um por baixo do outro */
     }
 
     .foto-capa {
-        width: 100%;
+        width: 100%; /* Faz a imagem de capa ocupar toda a largura */
     }
 
     h1 {
-        font-size: 30px;
+        font-size: 30px; /* Reduz o título principal em ecrãs pequenos */
     }
+}
+
+.accordion-button {
+    font-weight: bold; /* Coloca as perguntas a negrito */
+}
+
+.curiosidade-dado {
+    margin: 4px 0 12px; /* Define o espaço à volta do dado da curiosidade */
+    color: #e63946; /* Destaca o dado com a cor vermelha */
+    font-size: 2rem; /* Aumenta o tamanho do dado */
+    font-weight: bold; /* Coloca o dado a negrito */
+}
+
+.nota-informativa {
+    color: #cccccc; /* Define a cor do texto da nota */
+    font-size: 0.95rem; /* Define o tamanho da letra da nota */
+}
+
+/* Botão compacto para abrir os créditos */
+.botao-creditos {
+    margin: 0 0 12px; /* Afasta o botão dos créditos do link de regresso */
+    padding: 5px 10px; /* Mantém o botão pequeno */
+    border: 1px solid #e63946; /* Desenha um contorno vermelho */
+    border-radius: 5px; /* Arredonda os cantos */
+    background: transparent; /* Mantém o fundo transparente */
+    color: #e63946; /* Destaca o texto do botão */
+    font: inherit; /* Usa o tipo de letra do rodapé */
+    font-size: 0.9rem; /* Reduz ligeiramente o tamanho do texto */
+    cursor: pointer; /* Mostra que o botão pode ser clicado */
+}
+
+.botao-creditos:hover {
+    background-color: #242427; /* Realça o botão ao passar com o rato */
+}
+
+.conteudo-creditos {
+    margin: 0 auto 12px; /* Centra os créditos e cria espaço inferior */
+    font-size: 0.9rem; /* Apresenta os créditos num tamanho compacto */
+}
+
+.conteudo-creditos p {
+    margin: 4px 0; /* Aproxima as linhas dos créditos */
 }
